@@ -1,0 +1,20 @@
+{
+  "loot_requirements": {
+    "min_gold": 200000,
+    "min_elixir": 200000,
+    "min_dark_elixir": 100000
+  },
+  "match_mode": "any",
+  "_match_mode_options": "any = attack if ANY threshold is met | all = attack only if ALL thresholds are met",
+  "active_thresholds": {
+    "gold": true,
+    "elixir": true,
+    "dark_elixir": true
+  },
+  "_active_thresholds_note": "set false to ignore that resource entirely when deciding",
+  "surrender": {
+    "enabled": true,
+    "surrender_time": 70
+  },
+  "_surrender_note": "enabled=true -> surrender at surrender_time seconds after troop deployment starts. enabled=false -> skip surrender, proceed to return home stage."
+}

@@ -1,0 +1,88 @@
+{
+  "attack_mode": "tap",
+  "_attack_mode_options": "tap = burst tap deploy | hold = hold-point deploy | drag = drag and drop deploy",
+  "troops": {
+    "troop_1": {
+      "count": 10,
+      "enabled": true
+    },
+    "troop_2": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_3": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_4": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_5": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_6": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_7": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_8": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_9": {
+      "count": 0,
+      "enabled": true
+    },
+    "troop_10": {
+      "count": 0,
+      "enabled": true
+    }
+  },
+  "heroes": {
+    "king": {
+      "ability_delay": 5
+    },
+    "queen": {
+      "ability_delay": 6
+    },
+    "warden": {
+      "ability_delay": 7
+    },
+    "champion": {
+      "ability_delay": 20
+    },
+    "minion_prince": {
+      "ability_delay": 8
+    },
+    "dragon_duke": {
+      "ability_delay": 10
+    }
+  },
+  "spells": {
+    "clone": {
+      "count": 0,
+      "deploy_delay": 30
+    },
+    "rage": {
+      "count": 4,
+      "deploy_delay": 3
+    },
+    "freeze": {
+      "count": 0,
+      "deploy_delay": 45
+    },
+    "totem": {
+      "count": 0,
+      "deploy_delay": 60
+    },
+    "jump": {
+      "count": 0,
+      "deploy_delay": 5
+    }
+  }
+}
